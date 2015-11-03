@@ -5,5 +5,6 @@ The aim of the this project is to create  an Android App called,Accessibility Vi
 
 #Functional Requirments
 
-
- 
+1.
+2.
+3.
