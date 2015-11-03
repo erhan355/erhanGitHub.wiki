@@ -5,6 +5,6 @@ The aim of the this project is to create  an Android App called,Accessibility Vi
 
 #Functional Requirments
 
-## 1.Basic Violations
-### 1.1 Pavement Violation
-### 1.2 Architectural Violation
+1.Basic Violations
+ 1. Pavement Violation
+ 2. Architectural Violation
